@@ -1,0 +1,19 @@
+<%- include('partials/header') %>
+
+<section class="closed-box">
+  <h1>We're currently closed</h1>
+  <p>
+    Working hours:
+    <strong>Mon–Fri, <%= workStart %>:00–<%= workEnd %>:00</strong> (<%=
+    timezone %>).
+  </p>
+  <p>
+    Local time now: <strong><%= currentTime %></strong> on <%= currentDay %>.
+  </p>
+  <p>
+    Please come back during working hours. You can still browse info on this
+    page, but interactive features are limited.
+  </p>
+</section>
+
+<%- include('partials/footer') %>
